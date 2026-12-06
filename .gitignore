@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+.streamlit/secrets.toml
+outputs/*
+!outputs/demo-report.json

@@ -1,0 +1,2972 @@
+[
+  {
+    "dataset": "load_breast_cancer",
+    "seed": 42,
+    "injected_train_label_noise": 0,
+    "baseline_f1": 0.9777639558389053,
+    "balanced_accuracy": 0.9795047856845609,
+    "dummy_f1": 0.38362068965517243,
+    "train_rows": 426,
+    "validation_rows": 143,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 268,
+      "0": 158
+    },
+    "suspect_fraction": 0.009389671361502348,
+    "anomaly_fraction": 0.051643192488262914,
+    "impacts": [
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9777639558389053,
+        "variant_f1": 0.9851227632126509,
+        "delta_f1": 0.007358807373745613,
+        "training_rows": 422
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9777639558389053,
+        "variant_f1": 0.9777639558389053,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9777639558389053,
+        "variant_f1": 0.9777639558389053,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9777639558389053,
+        "variant_f1": 0.9777639558389053,
+        "delta_f1": 0.0,
+        "training_rows": 404
+      },
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9777639558389053,
+        "variant_f1": 0.9704545454545455,
+        "delta_f1": -0.007309410384359838,
+        "training_rows": 426
+      }
+    ],
+    "drift": [
+      {
+        "feature": "mean smoothness",
+        "ks": 0.159887061295512,
+        "p_raw": 0.007256365472131042
+      },
+      {
+        "feature": "worst smoothness",
+        "ks": 0.13483699399192356,
+        "p_raw": 0.0364079081512787
+      },
+      {
+        "feature": "mean fractal dimension",
+        "ks": 0.1116254637381398,
+        "p_raw": 0.12668967377453272
+      },
+      {
+        "feature": "radius error",
+        "ks": 0.10693062805738862,
+        "p_raw": 0.15839905722567338
+      },
+      {
+        "feature": "worst symmetry",
+        "ks": 0.10267901112971535,
+        "p_raw": 0.19225150518649656
+      },
+      {
+        "feature": "mean symmetry",
+        "ks": 0.09616205390853279,
+        "p_raw": 0.25493051020175855
+      },
+      {
+        "feature": "worst fractal dimension",
+        "ks": 0.09562034209921534,
+        "p_raw": 0.26071464948388473
+      },
+      {
+        "feature": "perimeter error",
+        "ks": 0.09378180504941068,
+        "p_raw": 0.28113936646539056
+      },
+      {
+        "feature": "texture error",
+        "ks": 0.0912866476246758,
+        "p_raw": 0.3107045221469214
+      },
+      {
+        "feature": "mean texture",
+        "ks": 0.08953018812173742,
+        "p_raw": 0.3330750509602216
+      },
+      {
+        "feature": "area error",
+        "ks": 0.08439213368790834,
+        "p_raw": 0.4033710968406733
+      },
+      {
+        "feature": "worst texture",
+        "ks": 0.08276699825995601,
+        "p_raw": 0.4277009550570727
+      },
+      {
+        "feature": "worst compactness",
+        "ks": 0.08276699825995601,
+        "p_raw": 0.4277009550570727
+      },
+      {
+        "feature": "mean compactness",
+        "ks": 0.08027184083522111,
+        "p_raw": 0.46638078779521225
+      },
+      {
+        "feature": "mean concave points",
+        "ks": 0.07500246232640599,
+        "p_raw": 0.5523038661611515
+      },
+      {
+        "feature": "concave points error",
+        "ks": 0.07162086739551528,
+        "p_raw": 0.6093381889517517
+      },
+      {
+        "feature": "smoothness error",
+        "ks": 0.06684395416789783,
+        "p_raw": 0.6928183711198864
+      },
+      {
+        "feature": "compactness error",
+        "ks": 0.06495617058997341,
+        "p_raw": 0.7248240516655042
+      },
+      {
+        "feature": "worst concave points",
+        "ks": 0.06495617058997341,
+        "p_raw": 0.7248240516655042
+      },
+      {
+        "feature": "symmetry error",
+        "ks": 0.06155816014970945,
+        "p_raw": 0.7837478434602787
+      },
+      {
+        "feature": "worst perimeter",
+        "ks": 0.06155816014970945,
+        "p_raw": 0.7837478434602787
+      },
+      {
+        "feature": "worst area",
+        "ks": 0.06141042056535014,
+        "p_raw": 0.7863396453780204
+      },
+      {
+        "feature": "concavity error",
+        "ks": 0.05988377819363735,
+        "p_raw": 0.8088738904610501
+      },
+      {
+        "feature": "mean concavity",
+        "ks": 0.05899734068748153,
+        "p_raw": 0.8243227749415487
+      },
+      {
+        "feature": "mean perimeter",
+        "ks": 0.05773334646574083,
+        "p_raw": 0.8411178169107631
+      },
+      {
+        "feature": "worst concavity",
+        "ks": 0.054581568666075705,
+        "p_raw": 0.8858192168401678
+      },
+      {
+        "feature": "worst radius",
+        "ks": 0.054368167044223384,
+        "p_raw": 0.8887743649797445
+      },
+      {
+        "feature": "mean area",
+        "ks": 0.05308775731310943,
+        "p_raw": 0.9027454747305865
+      },
+      {
+        "feature": "mean radius",
+        "ks": 0.050789586000853607,
+        "p_raw": 0.927793024909816
+      },
+      {
+        "feature": "fractal dimension error",
+        "ks": 0.04563511605765127,
+        "p_raw": 0.9694364440381762
+      }
+    ]
+  },
+  {
+    "dataset": "load_breast_cancer",
+    "seed": 42,
+    "injected_train_label_noise": 0.1,
+    "baseline_f1": 0.9332918675167159,
+    "balanced_accuracy": 0.9348730753225135,
+    "dummy_f1": 0.38362068965517243,
+    "train_rows": 426,
+    "validation_rows": 143,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 256,
+      "0": 170
+    },
+    "suspect_fraction": 0.08450704225352113,
+    "anomaly_fraction": 0.051643192488262914,
+    "impacts": [
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9332918675167159,
+        "variant_f1": 0.9702455264253016,
+        "delta_f1": 0.03695365890858571,
+        "training_rows": 390
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9332918675167159,
+        "variant_f1": 0.9404910528506034,
+        "delta_f1": 0.007199185333887526,
+        "training_rows": 404
+      },
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9332918675167159,
+        "variant_f1": 0.9337451737451739,
+        "delta_f1": 0.0004533062284579614,
+        "training_rows": 426
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9332918675167159,
+        "variant_f1": 0.9332918675167159,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9332918675167159,
+        "variant_f1": 0.9332918675167159,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      }
+    ],
+    "drift": [
+      {
+        "feature": "mean smoothness",
+        "ks": 0.159887061295512,
+        "p_raw": 0.007256365472131042
+      },
+      {
+        "feature": "worst smoothness",
+        "ks": 0.13483699399192356,
+        "p_raw": 0.0364079081512787
+      },
+      {
+        "feature": "mean fractal dimension",
+        "ks": 0.1116254637381398,
+        "p_raw": 0.12668967377453272
+      },
+      {
+        "feature": "radius error",
+        "ks": 0.10693062805738862,
+        "p_raw": 0.15839905722567338
+      },
+      {
+        "feature": "worst symmetry",
+        "ks": 0.10267901112971535,
+        "p_raw": 0.19225150518649656
+      },
+      {
+        "feature": "mean symmetry",
+        "ks": 0.09616205390853279,
+        "p_raw": 0.25493051020175855
+      },
+      {
+        "feature": "worst fractal dimension",
+        "ks": 0.09562034209921534,
+        "p_raw": 0.26071464948388473
+      },
+      {
+        "feature": "perimeter error",
+        "ks": 0.09378180504941068,
+        "p_raw": 0.28113936646539056
+      },
+      {
+        "feature": "texture error",
+        "ks": 0.0912866476246758,
+        "p_raw": 0.3107045221469214
+      },
+      {
+        "feature": "mean texture",
+        "ks": 0.08953018812173742,
+        "p_raw": 0.3330750509602216
+      },
+      {
+        "feature": "area error",
+        "ks": 0.08439213368790834,
+        "p_raw": 0.4033710968406733
+      },
+      {
+        "feature": "worst texture",
+        "ks": 0.08276699825995601,
+        "p_raw": 0.4277009550570727
+      },
+      {
+        "feature": "worst compactness",
+        "ks": 0.08276699825995601,
+        "p_raw": 0.4277009550570727
+      },
+      {
+        "feature": "mean compactness",
+        "ks": 0.08027184083522111,
+        "p_raw": 0.46638078779521225
+      },
+      {
+        "feature": "mean concave points",
+        "ks": 0.07500246232640599,
+        "p_raw": 0.5523038661611515
+      },
+      {
+        "feature": "concave points error",
+        "ks": 0.07162086739551528,
+        "p_raw": 0.6093381889517517
+      },
+      {
+        "feature": "smoothness error",
+        "ks": 0.06684395416789783,
+        "p_raw": 0.6928183711198864
+      },
+      {
+        "feature": "compactness error",
+        "ks": 0.06495617058997341,
+        "p_raw": 0.7248240516655042
+      },
+      {
+        "feature": "worst concave points",
+        "ks": 0.06495617058997341,
+        "p_raw": 0.7248240516655042
+      },
+      {
+        "feature": "symmetry error",
+        "ks": 0.06155816014970945,
+        "p_raw": 0.7837478434602787
+      },
+      {
+        "feature": "worst perimeter",
+        "ks": 0.06155816014970945,
+        "p_raw": 0.7837478434602787
+      },
+      {
+        "feature": "worst area",
+        "ks": 0.06141042056535014,
+        "p_raw": 0.7863396453780204
+      },
+      {
+        "feature": "concavity error",
+        "ks": 0.05988377819363735,
+        "p_raw": 0.8088738904610501
+      },
+      {
+        "feature": "mean concavity",
+        "ks": 0.05899734068748153,
+        "p_raw": 0.8243227749415487
+      },
+      {
+        "feature": "mean perimeter",
+        "ks": 0.05773334646574083,
+        "p_raw": 0.8411178169107631
+      },
+      {
+        "feature": "worst concavity",
+        "ks": 0.054581568666075705,
+        "p_raw": 0.8858192168401678
+      },
+      {
+        "feature": "worst radius",
+        "ks": 0.054368167044223384,
+        "p_raw": 0.8887743649797445
+      },
+      {
+        "feature": "mean area",
+        "ks": 0.05308775731310943,
+        "p_raw": 0.9027454747305865
+      },
+      {
+        "feature": "mean radius",
+        "ks": 0.050789586000853607,
+        "p_raw": 0.927793024909816
+      },
+      {
+        "feature": "fractal dimension error",
+        "ks": 0.04563511605765127,
+        "p_raw": 0.9694364440381762
+      }
+    ]
+  },
+  {
+    "dataset": "load_breast_cancer",
+    "seed": 42,
+    "injected_train_label_noise": 0.2,
+    "baseline_f1": 0.9400419287211741,
+    "balanced_accuracy": 0.9368497711194341,
+    "dummy_f1": 0.38362068965517243,
+    "train_rows": 426,
+    "validation_rows": 143,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 243,
+      "0": 183
+    },
+    "suspect_fraction": 0.12206572769953052,
+    "anomaly_fraction": 0.051643192488262914,
+    "impacts": [
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9400419287211741,
+        "variant_f1": 0.9623783214943435,
+        "delta_f1": 0.022336392773169456,
+        "training_rows": 374
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9400419287211741,
+        "variant_f1": 0.9400419287211741,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9400419287211741,
+        "variant_f1": 0.9400419287211741,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9400419287211741,
+        "variant_f1": 0.9322809786898185,
+        "delta_f1": -0.0077609500313555735,
+        "training_rows": 404
+      },
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9400419287211741,
+        "variant_f1": 0.9261363636363636,
+        "delta_f1": -0.013905565084810445,
+        "training_rows": 426
+      }
+    ],
+    "drift": [
+      {
+        "feature": "mean smoothness",
+        "ks": 0.159887061295512,
+        "p_raw": 0.007256365472131042
+      },
+      {
+        "feature": "worst smoothness",
+        "ks": 0.13483699399192356,
+        "p_raw": 0.0364079081512787
+      },
+      {
+        "feature": "mean fractal dimension",
+        "ks": 0.1116254637381398,
+        "p_raw": 0.12668967377453272
+      },
+      {
+        "feature": "radius error",
+        "ks": 0.10693062805738862,
+        "p_raw": 0.15839905722567338
+      },
+      {
+        "feature": "worst symmetry",
+        "ks": 0.10267901112971535,
+        "p_raw": 0.19225150518649656
+      },
+      {
+        "feature": "mean symmetry",
+        "ks": 0.09616205390853279,
+        "p_raw": 0.25493051020175855
+      },
+      {
+        "feature": "worst fractal dimension",
+        "ks": 0.09562034209921534,
+        "p_raw": 0.26071464948388473
+      },
+      {
+        "feature": "perimeter error",
+        "ks": 0.09378180504941068,
+        "p_raw": 0.28113936646539056
+      },
+      {
+        "feature": "texture error",
+        "ks": 0.0912866476246758,
+        "p_raw": 0.3107045221469214
+      },
+      {
+        "feature": "mean texture",
+        "ks": 0.08953018812173742,
+        "p_raw": 0.3330750509602216
+      },
+      {
+        "feature": "area error",
+        "ks": 0.08439213368790834,
+        "p_raw": 0.4033710968406733
+      },
+      {
+        "feature": "worst texture",
+        "ks": 0.08276699825995601,
+        "p_raw": 0.4277009550570727
+      },
+      {
+        "feature": "worst compactness",
+        "ks": 0.08276699825995601,
+        "p_raw": 0.4277009550570727
+      },
+      {
+        "feature": "mean compactness",
+        "ks": 0.08027184083522111,
+        "p_raw": 0.46638078779521225
+      },
+      {
+        "feature": "mean concave points",
+        "ks": 0.07500246232640599,
+        "p_raw": 0.5523038661611515
+      },
+      {
+        "feature": "concave points error",
+        "ks": 0.07162086739551528,
+        "p_raw": 0.6093381889517517
+      },
+      {
+        "feature": "smoothness error",
+        "ks": 0.06684395416789783,
+        "p_raw": 0.6928183711198864
+      },
+      {
+        "feature": "compactness error",
+        "ks": 0.06495617058997341,
+        "p_raw": 0.7248240516655042
+      },
+      {
+        "feature": "worst concave points",
+        "ks": 0.06495617058997341,
+        "p_raw": 0.7248240516655042
+      },
+      {
+        "feature": "symmetry error",
+        "ks": 0.06155816014970945,
+        "p_raw": 0.7837478434602787
+      },
+      {
+        "feature": "worst perimeter",
+        "ks": 0.06155816014970945,
+        "p_raw": 0.7837478434602787
+      },
+      {
+        "feature": "worst area",
+        "ks": 0.06141042056535014,
+        "p_raw": 0.7863396453780204
+      },
+      {
+        "feature": "concavity error",
+        "ks": 0.05988377819363735,
+        "p_raw": 0.8088738904610501
+      },
+      {
+        "feature": "mean concavity",
+        "ks": 0.05899734068748153,
+        "p_raw": 0.8243227749415487
+      },
+      {
+        "feature": "mean perimeter",
+        "ks": 0.05773334646574083,
+        "p_raw": 0.8411178169107631
+      },
+      {
+        "feature": "worst concavity",
+        "ks": 0.054581568666075705,
+        "p_raw": 0.8858192168401678
+      },
+      {
+        "feature": "worst radius",
+        "ks": 0.054368167044223384,
+        "p_raw": 0.8887743649797445
+      },
+      {
+        "feature": "mean area",
+        "ks": 0.05308775731310943,
+        "p_raw": 0.9027454747305865
+      },
+      {
+        "feature": "mean radius",
+        "ks": 0.050789586000853607,
+        "p_raw": 0.927793024909816
+      },
+      {
+        "feature": "fractal dimension error",
+        "ks": 0.04563511605765127,
+        "p_raw": 0.9694364440381762
+      }
+    ]
+  },
+  {
+    "dataset": "load_breast_cancer",
+    "seed": 43,
+    "injected_train_label_noise": 0,
+    "baseline_f1": 0.9758241758241759,
+    "balanced_accuracy": 0.9731062303899597,
+    "dummy_f1": 0.4041666666666667,
+    "train_rows": 426,
+    "validation_rows": 143,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 260,
+      "0": 166
+    },
+    "suspect_fraction": 0.011737089201877934,
+    "anomaly_fraction": 0.051643192488262914,
+    "impacts": [
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9758241758241759,
+        "variant_f1": 0.9758241758241759,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9758241758241759,
+        "variant_f1": 0.9758241758241759,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9758241758241759,
+        "variant_f1": 0.9758241758241759,
+        "delta_f1": 0.0,
+        "training_rows": 421
+      },
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9758241758241759,
+        "variant_f1": 0.9601649116942448,
+        "delta_f1": -0.015659264129931127,
+        "training_rows": 426
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9758241758241759,
+        "variant_f1": 0.9597069597069596,
+        "delta_f1": -0.016117216117216282,
+        "training_rows": 404
+      }
+    ],
+    "drift": [
+      {
+        "feature": "worst fractal dimension",
+        "ks": 0.11945566170918284,
+        "p_raw": 0.08518561509399915
+      },
+      {
+        "feature": "worst concave points",
+        "ks": 0.09680225877408977,
+        "p_raw": 0.2482465790947149
+      },
+      {
+        "feature": "radius error",
+        "ks": 0.09547260251485604,
+        "p_raw": 0.26229291537284594
+      },
+      {
+        "feature": "worst concavity",
+        "ks": 0.08903772284053975,
+        "p_raw": 0.33921106066330936
+      },
+      {
+        "feature": "smoothness error",
+        "ks": 0.08069864407892577,
+        "p_raw": 0.45892009179464305
+      },
+      {
+        "feature": "area error",
+        "ks": 0.08060015102268624,
+        "p_raw": 0.4606428054706677
+      },
+      {
+        "feature": "fractal dimension error",
+        "ks": 0.07913917068846646,
+        "p_raw": 0.48319917114526106
+      },
+      {
+        "feature": "worst symmetry",
+        "ks": 0.07848255031353622,
+        "p_raw": 0.49388156155063195
+      },
+      {
+        "feature": "mean smoothness",
+        "ks": 0.07769460586361995,
+        "p_raw": 0.5078761901141504
+      },
+      {
+        "feature": "mean concave points",
+        "ks": 0.07743195771364786,
+        "p_raw": 0.511955249805095
+      },
+      {
+        "feature": "symmetry error",
+        "ks": 0.07684099937621064,
+        "p_raw": 0.5206787214535972
+      },
+      {
+        "feature": "mean radius",
+        "ks": 0.07620079451065366,
+        "p_raw": 0.5313762733054114
+      },
+      {
+        "feature": "mean perimeter",
+        "ks": 0.0761515479825339,
+        "p_raw": 0.5323003718071845
+      },
+      {
+        "feature": "worst compactness",
+        "ks": 0.07185068452674087,
+        "p_raw": 0.6051052504069631
+      },
+      {
+        "feature": "worst area",
+        "ks": 0.06940477363012575,
+        "p_raw": 0.6477713987974262
+      },
+      {
+        "feature": "mean area",
+        "ks": 0.06920778751764667,
+        "p_raw": 0.6515893653191996
+      },
+      {
+        "feature": "mean compactness",
+        "ks": 0.06873173774582225,
+        "p_raw": 0.661198916259793
+      },
+      {
+        "feature": "worst radius",
+        "ks": 0.0667782921304048,
+        "p_raw": 0.694165743576315
+      },
+      {
+        "feature": "concave points error",
+        "ks": 0.06490692406185364,
+        "p_raw": 0.7256568925515351
+      },
+      {
+        "feature": "worst perimeter",
+        "ks": 0.06461144489313503,
+        "p_raw": 0.7310757799891275
+      },
+      {
+        "feature": "worst texture",
+        "ks": 0.06403690206507108,
+        "p_raw": 0.7423404612081277
+      },
+      {
+        "feature": "compactness error",
+        "ks": 0.06385633146196526,
+        "p_raw": 0.745728246559885
+      },
+      {
+        "feature": "mean symmetry",
+        "ks": 0.06226402705275945,
+        "p_raw": 0.770513606956815
+      },
+      {
+        "feature": "worst smoothness",
+        "ks": 0.06145966709346991,
+        "p_raw": 0.7854918450342315
+      },
+      {
+        "feature": "perimeter error",
+        "ks": 0.06050756754982107,
+        "p_raw": 0.7988751653861212
+      },
+      {
+        "feature": "mean fractal dimension",
+        "ks": 0.05758560688138153,
+        "p_raw": 0.8435294910443155
+      },
+      {
+        "feature": "concavity error",
+        "ks": 0.053924948291145476,
+        "p_raw": 0.8938148559714357
+      },
+      {
+        "feature": "mean texture",
+        "ks": 0.052775862635017566,
+        "p_raw": 0.90680342636152
+      },
+      {
+        "feature": "mean concavity",
+        "ks": 0.05193867165698152,
+        "p_raw": 0.9171815714782057
+      },
+      {
+        "feature": "texture error",
+        "ks": 0.04611116582947569,
+        "p_raw": 0.9662126324285994
+      }
+    ]
+  },
+  {
+    "dataset": "load_breast_cancer",
+    "seed": 43,
+    "injected_train_label_noise": 0.1,
+    "baseline_f1": 0.9592197570296013,
+    "balanced_accuracy": 0.9513670999551771,
+    "dummy_f1": 0.4041666666666667,
+    "train_rows": 426,
+    "validation_rows": 143,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 266,
+      "0": 160
+    },
+    "suspect_fraction": 0.0892018779342723,
+    "anomaly_fraction": 0.051643192488262914,
+    "impacts": [
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9592197570296013,
+        "variant_f1": 0.9679515912147019,
+        "delta_f1": 0.008731834185100595,
+        "training_rows": 426
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9592197570296013,
+        "variant_f1": 0.9671717171717171,
+        "delta_f1": 0.007951960142115855,
+        "training_rows": 404
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9592197570296013,
+        "variant_f1": 0.9592197570296013,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9592197570296013,
+        "variant_f1": 0.9592197570296013,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9592197570296013,
+        "variant_f1": 0.9507575757575757,
+        "delta_f1": -0.008462181272025582,
+        "training_rows": 388
+      }
+    ],
+    "drift": [
+      {
+        "feature": "worst fractal dimension",
+        "ks": 0.11945566170918284,
+        "p_raw": 0.08518561509399915
+      },
+      {
+        "feature": "worst concave points",
+        "ks": 0.09680225877408977,
+        "p_raw": 0.2482465790947149
+      },
+      {
+        "feature": "radius error",
+        "ks": 0.09547260251485604,
+        "p_raw": 0.26229291537284594
+      },
+      {
+        "feature": "worst concavity",
+        "ks": 0.08903772284053975,
+        "p_raw": 0.33921106066330936
+      },
+      {
+        "feature": "smoothness error",
+        "ks": 0.08069864407892577,
+        "p_raw": 0.45892009179464305
+      },
+      {
+        "feature": "area error",
+        "ks": 0.08060015102268624,
+        "p_raw": 0.4606428054706677
+      },
+      {
+        "feature": "fractal dimension error",
+        "ks": 0.07913917068846646,
+        "p_raw": 0.48319917114526106
+      },
+      {
+        "feature": "worst symmetry",
+        "ks": 0.07848255031353622,
+        "p_raw": 0.49388156155063195
+      },
+      {
+        "feature": "mean smoothness",
+        "ks": 0.07769460586361995,
+        "p_raw": 0.5078761901141504
+      },
+      {
+        "feature": "mean concave points",
+        "ks": 0.07743195771364786,
+        "p_raw": 0.511955249805095
+      },
+      {
+        "feature": "symmetry error",
+        "ks": 0.07684099937621064,
+        "p_raw": 0.5206787214535972
+      },
+      {
+        "feature": "mean radius",
+        "ks": 0.07620079451065366,
+        "p_raw": 0.5313762733054114
+      },
+      {
+        "feature": "mean perimeter",
+        "ks": 0.0761515479825339,
+        "p_raw": 0.5323003718071845
+      },
+      {
+        "feature": "worst compactness",
+        "ks": 0.07185068452674087,
+        "p_raw": 0.6051052504069631
+      },
+      {
+        "feature": "worst area",
+        "ks": 0.06940477363012575,
+        "p_raw": 0.6477713987974262
+      },
+      {
+        "feature": "mean area",
+        "ks": 0.06920778751764667,
+        "p_raw": 0.6515893653191996
+      },
+      {
+        "feature": "mean compactness",
+        "ks": 0.06873173774582225,
+        "p_raw": 0.661198916259793
+      },
+      {
+        "feature": "worst radius",
+        "ks": 0.0667782921304048,
+        "p_raw": 0.694165743576315
+      },
+      {
+        "feature": "concave points error",
+        "ks": 0.06490692406185364,
+        "p_raw": 0.7256568925515351
+      },
+      {
+        "feature": "worst perimeter",
+        "ks": 0.06461144489313503,
+        "p_raw": 0.7310757799891275
+      },
+      {
+        "feature": "worst texture",
+        "ks": 0.06403690206507108,
+        "p_raw": 0.7423404612081277
+      },
+      {
+        "feature": "compactness error",
+        "ks": 0.06385633146196526,
+        "p_raw": 0.745728246559885
+      },
+      {
+        "feature": "mean symmetry",
+        "ks": 0.06226402705275945,
+        "p_raw": 0.770513606956815
+      },
+      {
+        "feature": "worst smoothness",
+        "ks": 0.06145966709346991,
+        "p_raw": 0.7854918450342315
+      },
+      {
+        "feature": "perimeter error",
+        "ks": 0.06050756754982107,
+        "p_raw": 0.7988751653861212
+      },
+      {
+        "feature": "mean fractal dimension",
+        "ks": 0.05758560688138153,
+        "p_raw": 0.8435294910443155
+      },
+      {
+        "feature": "concavity error",
+        "ks": 0.053924948291145476,
+        "p_raw": 0.8938148559714357
+      },
+      {
+        "feature": "mean texture",
+        "ks": 0.052775862635017566,
+        "p_raw": 0.90680342636152
+      },
+      {
+        "feature": "mean concavity",
+        "ks": 0.05193867165698152,
+        "p_raw": 0.9171815714782057
+      },
+      {
+        "feature": "texture error",
+        "ks": 0.04611116582947569,
+        "p_raw": 0.9662126324285994
+      }
+    ]
+  },
+  {
+    "dataset": "load_breast_cancer",
+    "seed": 43,
+    "injected_train_label_noise": 0.2,
+    "baseline_f1": 0.9435897435897436,
+    "balanced_accuracy": 0.9410578216046616,
+    "dummy_f1": 0.4041666666666667,
+    "train_rows": 426,
+    "validation_rows": 143,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 239,
+      "0": 187
+    },
+    "suspect_fraction": 0.1056338028169014,
+    "anomaly_fraction": 0.051643192488262914,
+    "impacts": [
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9435897435897436,
+        "variant_f1": 0.9435897435897436,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9435897435897436,
+        "variant_f1": 0.9435897435897436,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9435897435897436,
+        "variant_f1": 0.9049202127659575,
+        "delta_f1": -0.0386695308237861,
+        "training_rows": 381
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9435897435897436,
+        "variant_f1": 0.8975475337558556,
+        "delta_f1": -0.04604220983388796,
+        "training_rows": 404
+      },
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9435897435897436,
+        "variant_f1": 0.8780903665814151,
+        "delta_f1": -0.06549937700832842,
+        "training_rows": 426
+      }
+    ],
+    "drift": [
+      {
+        "feature": "worst fractal dimension",
+        "ks": 0.11945566170918284,
+        "p_raw": 0.08518561509399915
+      },
+      {
+        "feature": "worst concave points",
+        "ks": 0.09680225877408977,
+        "p_raw": 0.2482465790947149
+      },
+      {
+        "feature": "radius error",
+        "ks": 0.09547260251485604,
+        "p_raw": 0.26229291537284594
+      },
+      {
+        "feature": "worst concavity",
+        "ks": 0.08903772284053975,
+        "p_raw": 0.33921106066330936
+      },
+      {
+        "feature": "smoothness error",
+        "ks": 0.08069864407892577,
+        "p_raw": 0.45892009179464305
+      },
+      {
+        "feature": "area error",
+        "ks": 0.08060015102268624,
+        "p_raw": 0.4606428054706677
+      },
+      {
+        "feature": "fractal dimension error",
+        "ks": 0.07913917068846646,
+        "p_raw": 0.48319917114526106
+      },
+      {
+        "feature": "worst symmetry",
+        "ks": 0.07848255031353622,
+        "p_raw": 0.49388156155063195
+      },
+      {
+        "feature": "mean smoothness",
+        "ks": 0.07769460586361995,
+        "p_raw": 0.5078761901141504
+      },
+      {
+        "feature": "mean concave points",
+        "ks": 0.07743195771364786,
+        "p_raw": 0.511955249805095
+      },
+      {
+        "feature": "symmetry error",
+        "ks": 0.07684099937621064,
+        "p_raw": 0.5206787214535972
+      },
+      {
+        "feature": "mean radius",
+        "ks": 0.07620079451065366,
+        "p_raw": 0.5313762733054114
+      },
+      {
+        "feature": "mean perimeter",
+        "ks": 0.0761515479825339,
+        "p_raw": 0.5323003718071845
+      },
+      {
+        "feature": "worst compactness",
+        "ks": 0.07185068452674087,
+        "p_raw": 0.6051052504069631
+      },
+      {
+        "feature": "worst area",
+        "ks": 0.06940477363012575,
+        "p_raw": 0.6477713987974262
+      },
+      {
+        "feature": "mean area",
+        "ks": 0.06920778751764667,
+        "p_raw": 0.6515893653191996
+      },
+      {
+        "feature": "mean compactness",
+        "ks": 0.06873173774582225,
+        "p_raw": 0.661198916259793
+      },
+      {
+        "feature": "worst radius",
+        "ks": 0.0667782921304048,
+        "p_raw": 0.694165743576315
+      },
+      {
+        "feature": "concave points error",
+        "ks": 0.06490692406185364,
+        "p_raw": 0.7256568925515351
+      },
+      {
+        "feature": "worst perimeter",
+        "ks": 0.06461144489313503,
+        "p_raw": 0.7310757799891275
+      },
+      {
+        "feature": "worst texture",
+        "ks": 0.06403690206507108,
+        "p_raw": 0.7423404612081277
+      },
+      {
+        "feature": "compactness error",
+        "ks": 0.06385633146196526,
+        "p_raw": 0.745728246559885
+      },
+      {
+        "feature": "mean symmetry",
+        "ks": 0.06226402705275945,
+        "p_raw": 0.770513606956815
+      },
+      {
+        "feature": "worst smoothness",
+        "ks": 0.06145966709346991,
+        "p_raw": 0.7854918450342315
+      },
+      {
+        "feature": "perimeter error",
+        "ks": 0.06050756754982107,
+        "p_raw": 0.7988751653861212
+      },
+      {
+        "feature": "mean fractal dimension",
+        "ks": 0.05758560688138153,
+        "p_raw": 0.8435294910443155
+      },
+      {
+        "feature": "concavity error",
+        "ks": 0.053924948291145476,
+        "p_raw": 0.8938148559714357
+      },
+      {
+        "feature": "mean texture",
+        "ks": 0.052775862635017566,
+        "p_raw": 0.90680342636152
+      },
+      {
+        "feature": "mean concavity",
+        "ks": 0.05193867165698152,
+        "p_raw": 0.9171815714782057
+      },
+      {
+        "feature": "texture error",
+        "ks": 0.04611116582947569,
+        "p_raw": 0.9662126324285994
+      }
+    ]
+  },
+  {
+    "dataset": "load_breast_cancer",
+    "seed": 44,
+    "injected_train_label_noise": 0,
+    "baseline_f1": 0.9765995745377188,
+    "balanced_accuracy": 0.9790570175438597,
+    "dummy_f1": 0.39915966386554624,
+    "train_rows": 426,
+    "validation_rows": 143,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 262,
+      "0": 164
+    },
+    "suspect_fraction": 0.014084507042253521,
+    "anomaly_fraction": 0.051643192488262914,
+    "impacts": [
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9765995745377188,
+        "variant_f1": 0.9843201754385964,
+        "delta_f1": 0.007720600900877561,
+        "training_rows": 404
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9765995745377188,
+        "variant_f1": 0.9765995745377188,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9765995745377188,
+        "variant_f1": 0.9765995745377188,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9765995745377188,
+        "variant_f1": 0.9689535388623534,
+        "delta_f1": -0.007646035675365481,
+        "training_rows": 426
+      },
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9765995745377188,
+        "variant_f1": 0.9683067375886525,
+        "delta_f1": -0.008292836949066351,
+        "training_rows": 420
+      }
+    ],
+    "drift": [
+      {
+        "feature": "symmetry error",
+        "ks": 0.12149118487146657,
+        "p_raw": 0.07667822115940422
+      },
+      {
+        "feature": "compactness error",
+        "ks": 0.10632325421057816,
+        "p_raw": 0.16280583846960386
+      },
+      {
+        "feature": "smoothness error",
+        "ks": 0.0906136117403723,
+        "p_raw": 0.31869636106568133
+      },
+      {
+        "feature": "concave points error",
+        "ks": 0.08994057585606881,
+        "p_raw": 0.32762020259285507
+      },
+      {
+        "feature": "fractal dimension error",
+        "ks": 0.08987491381857579,
+        "p_raw": 0.32848616295096345
+      },
+      {
+        "feature": "mean fractal dimension",
+        "ks": 0.0889392297843002,
+        "p_raw": 0.34044703824987615
+      },
+      {
+        "feature": "worst concave points",
+        "ks": 0.08706786171574904,
+        "p_raw": 0.3659337665764381
+      },
+      {
+        "feature": "mean area",
+        "ks": 0.0830296464099281,
+        "p_raw": 0.42323569282763585
+      },
+      {
+        "feature": "mean concavity",
+        "ks": 0.08143734200072228,
+        "p_raw": 0.4470741139765533
+      },
+      {
+        "feature": "mean concave points",
+        "ks": 0.08117469385075018,
+        "p_raw": 0.45078659805141663
+      },
+      {
+        "feature": "mean radius",
+        "ks": 0.08068222856955251,
+        "p_raw": 0.45916296341134005
+      },
+      {
+        "feature": "worst texture",
+        "ks": 0.07777668341048623,
+        "p_raw": 0.5066571703787048
+      },
+      {
+        "feature": "worst radius",
+        "ks": 0.07613513247316064,
+        "p_raw": 0.5325477837130203
+      },
+      {
+        "feature": "worst fractal dimension",
+        "ks": 0.07421451787648971,
+        "p_raw": 0.5643960408264914
+      },
+      {
+        "feature": "worst area",
+        "ks": 0.07368922157654552,
+        "p_raw": 0.5742627664804123
+      },
+      {
+        "feature": "mean perimeter",
+        "ks": 0.07363997504842575,
+        "p_raw": 0.5752398999998543
+      },
+      {
+        "feature": "worst perimeter",
+        "ks": 0.07363997504842575,
+        "p_raw": 0.5752398999998543
+      },
+      {
+        "feature": "radius error",
+        "ks": 0.07209691716733971,
+        "p_raw": 0.6010395915516021
+      },
+      {
+        "feature": "mean symmetry",
+        "ks": 0.0692734495551397,
+        "p_raw": 0.6502674477235542
+      },
+      {
+        "feature": "perimeter error",
+        "ks": 0.06858399816146295,
+        "p_raw": 0.6640992406894122
+      },
+      {
+        "feature": "mean smoothness",
+        "ks": 0.06840342755835714,
+        "p_raw": 0.6673919876419986
+      },
+      {
+        "feature": "concavity error",
+        "ks": 0.06658130601792574,
+        "p_raw": 0.698145502252901
+      },
+      {
+        "feature": "worst symmetry",
+        "ks": 0.06206704094028038,
+        "p_raw": 0.7742258150043859
+      },
+      {
+        "feature": "texture error",
+        "ks": 0.06160740667782921,
+        "p_raw": 0.7828560509538867
+      },
+      {
+        "feature": "area error",
+        "ks": 0.05935848189369316,
+        "p_raw": 0.8182491477596205
+      },
+      {
+        "feature": "mean compactness",
+        "ks": 0.05861978397189665,
+        "p_raw": 0.8293767094545246
+      },
+      {
+        "feature": "mean texture",
+        "ks": 0.055303851078498965,
+        "p_raw": 0.8751704456032124
+      },
+      {
+        "feature": "worst smoothness",
+        "ks": 0.053629469122426866,
+        "p_raw": 0.8965860147667619
+      },
+      {
+        "feature": "worst concavity",
+        "ks": 0.053432483009947795,
+        "p_raw": 0.898551836472593
+      },
+      {
+        "feature": "worst compactness",
+        "ks": 0.05113431169769198,
+        "p_raw": 0.9242427669704096
+      }
+    ]
+  },
+  {
+    "dataset": "load_breast_cancer",
+    "seed": 44,
+    "injected_train_label_noise": 0.1,
+    "baseline_f1": 0.9529605263157894,
+    "balanced_accuracy": 0.9529605263157894,
+    "dummy_f1": 0.39915966386554624,
+    "train_rows": 426,
+    "validation_rows": 143,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 260,
+      "0": 166
+    },
+    "suspect_fraction": 0.08215962441314555,
+    "anomaly_fraction": 0.051643192488262914,
+    "impacts": [
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9529605263157894,
+        "variant_f1": 0.9529605263157894,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9529605263157894,
+        "variant_f1": 0.9529605263157894,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9529605263157894,
+        "variant_f1": 0.9453990072546774,
+        "delta_f1": -0.007561519061112021,
+        "training_rows": 391
+      },
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9529605263157894,
+        "variant_f1": 0.9379070777247069,
+        "delta_f1": -0.015053448591082486,
+        "training_rows": 426
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9529605263157894,
+        "variant_f1": 0.9290713695232846,
+        "delta_f1": -0.023889156792504807,
+        "training_rows": 404
+      }
+    ],
+    "drift": [
+      {
+        "feature": "symmetry error",
+        "ks": 0.12149118487146657,
+        "p_raw": 0.07667822115940422
+      },
+      {
+        "feature": "compactness error",
+        "ks": 0.10632325421057816,
+        "p_raw": 0.16280583846960386
+      },
+      {
+        "feature": "smoothness error",
+        "ks": 0.0906136117403723,
+        "p_raw": 0.31869636106568133
+      },
+      {
+        "feature": "concave points error",
+        "ks": 0.08994057585606881,
+        "p_raw": 0.32762020259285507
+      },
+      {
+        "feature": "fractal dimension error",
+        "ks": 0.08987491381857579,
+        "p_raw": 0.32848616295096345
+      },
+      {
+        "feature": "mean fractal dimension",
+        "ks": 0.0889392297843002,
+        "p_raw": 0.34044703824987615
+      },
+      {
+        "feature": "worst concave points",
+        "ks": 0.08706786171574904,
+        "p_raw": 0.3659337665764381
+      },
+      {
+        "feature": "mean area",
+        "ks": 0.0830296464099281,
+        "p_raw": 0.42323569282763585
+      },
+      {
+        "feature": "mean concavity",
+        "ks": 0.08143734200072228,
+        "p_raw": 0.4470741139765533
+      },
+      {
+        "feature": "mean concave points",
+        "ks": 0.08117469385075018,
+        "p_raw": 0.45078659805141663
+      },
+      {
+        "feature": "mean radius",
+        "ks": 0.08068222856955251,
+        "p_raw": 0.45916296341134005
+      },
+      {
+        "feature": "worst texture",
+        "ks": 0.07777668341048623,
+        "p_raw": 0.5066571703787048
+      },
+      {
+        "feature": "worst radius",
+        "ks": 0.07613513247316064,
+        "p_raw": 0.5325477837130203
+      },
+      {
+        "feature": "worst fractal dimension",
+        "ks": 0.07421451787648971,
+        "p_raw": 0.5643960408264914
+      },
+      {
+        "feature": "worst area",
+        "ks": 0.07368922157654552,
+        "p_raw": 0.5742627664804123
+      },
+      {
+        "feature": "mean perimeter",
+        "ks": 0.07363997504842575,
+        "p_raw": 0.5752398999998543
+      },
+      {
+        "feature": "worst perimeter",
+        "ks": 0.07363997504842575,
+        "p_raw": 0.5752398999998543
+      },
+      {
+        "feature": "radius error",
+        "ks": 0.07209691716733971,
+        "p_raw": 0.6010395915516021
+      },
+      {
+        "feature": "mean symmetry",
+        "ks": 0.0692734495551397,
+        "p_raw": 0.6502674477235542
+      },
+      {
+        "feature": "perimeter error",
+        "ks": 0.06858399816146295,
+        "p_raw": 0.6640992406894122
+      },
+      {
+        "feature": "mean smoothness",
+        "ks": 0.06840342755835714,
+        "p_raw": 0.6673919876419986
+      },
+      {
+        "feature": "concavity error",
+        "ks": 0.06658130601792574,
+        "p_raw": 0.698145502252901
+      },
+      {
+        "feature": "worst symmetry",
+        "ks": 0.06206704094028038,
+        "p_raw": 0.7742258150043859
+      },
+      {
+        "feature": "texture error",
+        "ks": 0.06160740667782921,
+        "p_raw": 0.7828560509538867
+      },
+      {
+        "feature": "area error",
+        "ks": 0.05935848189369316,
+        "p_raw": 0.8182491477596205
+      },
+      {
+        "feature": "mean compactness",
+        "ks": 0.05861978397189665,
+        "p_raw": 0.8293767094545246
+      },
+      {
+        "feature": "mean texture",
+        "ks": 0.055303851078498965,
+        "p_raw": 0.8751704456032124
+      },
+      {
+        "feature": "worst smoothness",
+        "ks": 0.053629469122426866,
+        "p_raw": 0.8965860147667619
+      },
+      {
+        "feature": "worst concavity",
+        "ks": 0.053432483009947795,
+        "p_raw": 0.898551836472593
+      },
+      {
+        "feature": "worst compactness",
+        "ks": 0.05113431169769198,
+        "p_raw": 0.9242427669704096
+      }
+    ]
+  },
+  {
+    "dataset": "load_breast_cancer",
+    "seed": 44,
+    "injected_train_label_noise": 0.2,
+    "baseline_f1": 0.9216008771929824,
+    "balanced_accuracy": 0.9216008771929824,
+    "dummy_f1": 0.39915966386554624,
+    "train_rows": 426,
+    "validation_rows": 143,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 239,
+      "0": 187
+    },
+    "suspect_fraction": 0.107981220657277,
+    "anomaly_fraction": 0.051643192488262914,
+    "impacts": [
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9216008771929824,
+        "variant_f1": 0.9459298871063577,
+        "delta_f1": 0.024329009913375277,
+        "training_rows": 404
+      },
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9216008771929824,
+        "variant_f1": 0.9304812834224598,
+        "delta_f1": 0.008880406229477389,
+        "training_rows": 380
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9216008771929824,
+        "variant_f1": 0.9216008771929824,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9216008771929824,
+        "variant_f1": 0.9216008771929824,
+        "delta_f1": 0.0,
+        "training_rows": 426
+      },
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9216008771929824,
+        "variant_f1": 0.8871349644830308,
+        "delta_f1": -0.034465912709951696,
+        "training_rows": 426
+      }
+    ],
+    "drift": [
+      {
+        "feature": "symmetry error",
+        "ks": 0.12149118487146657,
+        "p_raw": 0.07667822115940422
+      },
+      {
+        "feature": "compactness error",
+        "ks": 0.10632325421057816,
+        "p_raw": 0.16280583846960386
+      },
+      {
+        "feature": "smoothness error",
+        "ks": 0.0906136117403723,
+        "p_raw": 0.31869636106568133
+      },
+      {
+        "feature": "concave points error",
+        "ks": 0.08994057585606881,
+        "p_raw": 0.32762020259285507
+      },
+      {
+        "feature": "fractal dimension error",
+        "ks": 0.08987491381857579,
+        "p_raw": 0.32848616295096345
+      },
+      {
+        "feature": "mean fractal dimension",
+        "ks": 0.0889392297843002,
+        "p_raw": 0.34044703824987615
+      },
+      {
+        "feature": "worst concave points",
+        "ks": 0.08706786171574904,
+        "p_raw": 0.3659337665764381
+      },
+      {
+        "feature": "mean area",
+        "ks": 0.0830296464099281,
+        "p_raw": 0.42323569282763585
+      },
+      {
+        "feature": "mean concavity",
+        "ks": 0.08143734200072228,
+        "p_raw": 0.4470741139765533
+      },
+      {
+        "feature": "mean concave points",
+        "ks": 0.08117469385075018,
+        "p_raw": 0.45078659805141663
+      },
+      {
+        "feature": "mean radius",
+        "ks": 0.08068222856955251,
+        "p_raw": 0.45916296341134005
+      },
+      {
+        "feature": "worst texture",
+        "ks": 0.07777668341048623,
+        "p_raw": 0.5066571703787048
+      },
+      {
+        "feature": "worst radius",
+        "ks": 0.07613513247316064,
+        "p_raw": 0.5325477837130203
+      },
+      {
+        "feature": "worst fractal dimension",
+        "ks": 0.07421451787648971,
+        "p_raw": 0.5643960408264914
+      },
+      {
+        "feature": "worst area",
+        "ks": 0.07368922157654552,
+        "p_raw": 0.5742627664804123
+      },
+      {
+        "feature": "mean perimeter",
+        "ks": 0.07363997504842575,
+        "p_raw": 0.5752398999998543
+      },
+      {
+        "feature": "worst perimeter",
+        "ks": 0.07363997504842575,
+        "p_raw": 0.5752398999998543
+      },
+      {
+        "feature": "radius error",
+        "ks": 0.07209691716733971,
+        "p_raw": 0.6010395915516021
+      },
+      {
+        "feature": "mean symmetry",
+        "ks": 0.0692734495551397,
+        "p_raw": 0.6502674477235542
+      },
+      {
+        "feature": "perimeter error",
+        "ks": 0.06858399816146295,
+        "p_raw": 0.6640992406894122
+      },
+      {
+        "feature": "mean smoothness",
+        "ks": 0.06840342755835714,
+        "p_raw": 0.6673919876419986
+      },
+      {
+        "feature": "concavity error",
+        "ks": 0.06658130601792574,
+        "p_raw": 0.698145502252901
+      },
+      {
+        "feature": "worst symmetry",
+        "ks": 0.06206704094028038,
+        "p_raw": 0.7742258150043859
+      },
+      {
+        "feature": "texture error",
+        "ks": 0.06160740667782921,
+        "p_raw": 0.7828560509538867
+      },
+      {
+        "feature": "area error",
+        "ks": 0.05935848189369316,
+        "p_raw": 0.8182491477596205
+      },
+      {
+        "feature": "mean compactness",
+        "ks": 0.05861978397189665,
+        "p_raw": 0.8293767094545246
+      },
+      {
+        "feature": "mean texture",
+        "ks": 0.055303851078498965,
+        "p_raw": 0.8751704456032124
+      },
+      {
+        "feature": "worst smoothness",
+        "ks": 0.053629469122426866,
+        "p_raw": 0.8965860147667619
+      },
+      {
+        "feature": "worst concavity",
+        "ks": 0.053432483009947795,
+        "p_raw": 0.898551836472593
+      },
+      {
+        "feature": "worst compactness",
+        "ks": 0.05113431169769198,
+        "p_raw": 0.9242427669704096
+      }
+    ]
+  },
+  {
+    "dataset": "load_wine",
+    "seed": 42,
+    "injected_train_label_noise": 0,
+    "baseline_f1": 0.9771428571428572,
+    "balanced_accuracy": 0.9814814814814815,
+    "dummy_f1": 0.19047619047619047,
+    "train_rows": 133,
+    "validation_rows": 45,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 53,
+      "0": 44,
+      "2": 36
+    },
+    "suspect_fraction": 0.0,
+    "anomaly_fraction": 0.05263157894736842,
+    "impacts": [
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9771428571428572,
+        "variant_f1": 0.9771428571428572,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9771428571428572,
+        "variant_f1": 0.9771428571428572,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9771428571428572,
+        "variant_f1": 0.9771428571428572,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9771428571428572,
+        "variant_f1": 0.9771428571428572,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9771428571428572,
+        "variant_f1": 0.9771428571428572,
+        "delta_f1": 0.0,
+        "training_rows": 126
+      }
+    ],
+    "drift": [
+      {
+        "feature": "malic_acid",
+        "ks": 0.18295739348370926,
+        "p_raw": 0.18135925238890035
+      },
+      {
+        "feature": "alcohol",
+        "ks": 0.17276524644945698,
+        "p_raw": 0.23525255417875612
+      },
+      {
+        "feature": "total_phenols",
+        "ks": 0.16123642439431912,
+        "p_raw": 0.3039980082040319
+      },
+      {
+        "feature": "magnesium",
+        "ks": 0.1390142021720969,
+        "p_raw": 0.47979447267294584
+      },
+      {
+        "feature": "ash",
+        "ks": 0.1136173767752715,
+        "p_raw": 0.729514703688754
+      },
+      {
+        "feature": "od280/od315_of_diluted_wines",
+        "ks": 0.11345029239766082,
+        "p_raw": 0.7309838295019444
+      },
+      {
+        "feature": "alcalinity_of_ash",
+        "ks": 0.08705096073517127,
+        "p_raw": 0.934852165712843
+      },
+      {
+        "feature": "proanthocyanins",
+        "ks": 0.08487886382623225,
+        "p_raw": 0.9471353290005187
+      },
+      {
+        "feature": "color_intensity",
+        "ks": 0.07318295739348371,
+        "p_raw": 0.9851611538930074
+      },
+      {
+        "feature": "proline",
+        "ks": 0.070843776106934,
+        "p_raw": 0.9897176935986637
+      },
+      {
+        "feature": "nonflavanoid_phenols",
+        "ks": 0.07067669172932331,
+        "p_raw": 0.9900038290971552
+      },
+      {
+        "feature": "flavanoids",
+        "ks": 0.058646616541353384,
+        "p_raw": 0.999121490690561
+      },
+      {
+        "feature": "hue",
+        "ks": 0.05680868838763575,
+        "p_raw": 0.9994873554387647
+      }
+    ]
+  },
+  {
+    "dataset": "load_wine",
+    "seed": 42,
+    "injected_train_label_noise": 0.1,
+    "baseline_f1": 0.9069987228607919,
+    "balanced_accuracy": 0.9092592592592593,
+    "dummy_f1": 0.19047619047619047,
+    "train_rows": 133,
+    "validation_rows": 45,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 50,
+      "0": 47,
+      "2": 36
+    },
+    "suspect_fraction": 0.06766917293233082,
+    "anomaly_fraction": 0.05263157894736842,
+    "impacts": [
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9069987228607919,
+        "variant_f1": 0.9488636363636364,
+        "delta_f1": 0.04186491350284449,
+        "training_rows": 124
+      },
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9069987228607919,
+        "variant_f1": 0.932030932030932,
+        "delta_f1": 0.02503220917014015,
+        "training_rows": 133
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9069987228607919,
+        "variant_f1": 0.9069987228607919,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9069987228607919,
+        "variant_f1": 0.9069987228607919,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9069987228607919,
+        "variant_f1": 0.8814814814814814,
+        "delta_f1": -0.02551724137931044,
+        "training_rows": 126
+      }
+    ],
+    "drift": [
+      {
+        "feature": "malic_acid",
+        "ks": 0.18295739348370926,
+        "p_raw": 0.18135925238890035
+      },
+      {
+        "feature": "alcohol",
+        "ks": 0.17276524644945698,
+        "p_raw": 0.23525255417875612
+      },
+      {
+        "feature": "total_phenols",
+        "ks": 0.16123642439431912,
+        "p_raw": 0.3039980082040319
+      },
+      {
+        "feature": "magnesium",
+        "ks": 0.1390142021720969,
+        "p_raw": 0.47979447267294584
+      },
+      {
+        "feature": "ash",
+        "ks": 0.1136173767752715,
+        "p_raw": 0.729514703688754
+      },
+      {
+        "feature": "od280/od315_of_diluted_wines",
+        "ks": 0.11345029239766082,
+        "p_raw": 0.7309838295019444
+      },
+      {
+        "feature": "alcalinity_of_ash",
+        "ks": 0.08705096073517127,
+        "p_raw": 0.934852165712843
+      },
+      {
+        "feature": "proanthocyanins",
+        "ks": 0.08487886382623225,
+        "p_raw": 0.9471353290005187
+      },
+      {
+        "feature": "color_intensity",
+        "ks": 0.07318295739348371,
+        "p_raw": 0.9851611538930074
+      },
+      {
+        "feature": "proline",
+        "ks": 0.070843776106934,
+        "p_raw": 0.9897176935986637
+      },
+      {
+        "feature": "nonflavanoid_phenols",
+        "ks": 0.07067669172932331,
+        "p_raw": 0.9900038290971552
+      },
+      {
+        "feature": "flavanoids",
+        "ks": 0.058646616541353384,
+        "p_raw": 0.999121490690561
+      },
+      {
+        "feature": "hue",
+        "ks": 0.05680868838763575,
+        "p_raw": 0.9994873554387647
+      }
+    ]
+  },
+  {
+    "dataset": "load_wine",
+    "seed": 42,
+    "injected_train_label_noise": 0.2,
+    "baseline_f1": 0.9159885297992716,
+    "balanced_accuracy": 0.9166666666666666,
+    "dummy_f1": 0.16666666666666666,
+    "train_rows": 133,
+    "validation_rows": 45,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "0": 56,
+      "1": 41,
+      "2": 36
+    },
+    "suspect_fraction": 0.10526315789473684,
+    "anomaly_fraction": 0.05263157894736842,
+    "impacts": [
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9159885297992716,
+        "variant_f1": 0.9595588235294118,
+        "delta_f1": 0.04357029373014021,
+        "training_rows": 133
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9159885297992716,
+        "variant_f1": 0.9191176470588235,
+        "delta_f1": 0.0031291172595518946,
+        "training_rows": 126
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9159885297992716,
+        "variant_f1": 0.9159885297992716,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9159885297992716,
+        "variant_f1": 0.9159885297992716,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9159885297992716,
+        "variant_f1": 0.8936875395319418,
+        "delta_f1": -0.02230099026732979,
+        "training_rows": 119
+      }
+    ],
+    "drift": [
+      {
+        "feature": "malic_acid",
+        "ks": 0.18295739348370926,
+        "p_raw": 0.18135925238890035
+      },
+      {
+        "feature": "alcohol",
+        "ks": 0.17276524644945698,
+        "p_raw": 0.23525255417875612
+      },
+      {
+        "feature": "total_phenols",
+        "ks": 0.16123642439431912,
+        "p_raw": 0.3039980082040319
+      },
+      {
+        "feature": "magnesium",
+        "ks": 0.1390142021720969,
+        "p_raw": 0.47979447267294584
+      },
+      {
+        "feature": "ash",
+        "ks": 0.1136173767752715,
+        "p_raw": 0.729514703688754
+      },
+      {
+        "feature": "od280/od315_of_diluted_wines",
+        "ks": 0.11345029239766082,
+        "p_raw": 0.7309838295019444
+      },
+      {
+        "feature": "alcalinity_of_ash",
+        "ks": 0.08705096073517127,
+        "p_raw": 0.934852165712843
+      },
+      {
+        "feature": "proanthocyanins",
+        "ks": 0.08487886382623225,
+        "p_raw": 0.9471353290005187
+      },
+      {
+        "feature": "color_intensity",
+        "ks": 0.07318295739348371,
+        "p_raw": 0.9851611538930074
+      },
+      {
+        "feature": "proline",
+        "ks": 0.070843776106934,
+        "p_raw": 0.9897176935986637
+      },
+      {
+        "feature": "nonflavanoid_phenols",
+        "ks": 0.07067669172932331,
+        "p_raw": 0.9900038290971552
+      },
+      {
+        "feature": "flavanoids",
+        "ks": 0.058646616541353384,
+        "p_raw": 0.999121490690561
+      },
+      {
+        "feature": "hue",
+        "ks": 0.05680868838763575,
+        "p_raw": 0.9994873554387647
+      }
+    ]
+  },
+  {
+    "dataset": "load_wine",
+    "seed": 43,
+    "injected_train_label_noise": 0,
+    "baseline_f1": 0.9474747474747475,
+    "balanced_accuracy": 0.9474747474747475,
+    "dummy_f1": 0.16666666666666666,
+    "train_rows": 133,
+    "validation_rows": 45,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 56,
+      "0": 40,
+      "2": 37
+    },
+    "suspect_fraction": 0.007518796992481203,
+    "anomaly_fraction": 0.05263157894736842,
+    "impacts": [
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9474747474747475,
+        "variant_f1": 0.9474747474747475,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9474747474747475,
+        "variant_f1": 0.9474747474747475,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9474747474747475,
+        "variant_f1": 0.9474747474747475,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9474747474747475,
+        "variant_f1": 0.9266672025292716,
+        "delta_f1": -0.020807544945475875,
+        "training_rows": 132
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9474747474747475,
+        "variant_f1": 0.9266672025292716,
+        "delta_f1": -0.020807544945475875,
+        "training_rows": 126
+      }
+    ],
+    "drift": [
+      {
+        "feature": "alcalinity_of_ash",
+        "ks": 0.2504594820384294,
+        "p_raw": 0.02367785338738402
+      },
+      {
+        "feature": "nonflavanoid_phenols",
+        "ks": 0.19431913116123642,
+        "p_raw": 0.1349818126798875
+      },
+      {
+        "feature": "hue",
+        "ks": 0.19264828738512949,
+        "p_raw": 0.14074020147076993
+      },
+      {
+        "feature": "proline",
+        "ks": 0.1898078529657477,
+        "p_raw": 0.15234742057831102
+      },
+      {
+        "feature": "alcohol",
+        "ks": 0.18546365914786966,
+        "p_raw": 0.17005102733490898
+      },
+      {
+        "feature": "color_intensity",
+        "ks": 0.1622389306599833,
+        "p_raw": 0.2966813122056042
+      },
+      {
+        "feature": "magnesium",
+        "ks": 0.16157059314954053,
+        "p_raw": 0.3013631325943046
+      },
+      {
+        "feature": "flavanoids",
+        "ks": 0.1567251461988304,
+        "p_raw": 0.33772104013333254
+      },
+      {
+        "feature": "malic_acid",
+        "ks": 0.15254803675856307,
+        "p_raw": 0.36941672698536454
+      },
+      {
+        "feature": "total_phenols",
+        "ks": 0.14285714285714285,
+        "p_raw": 0.45050762607513245
+      },
+      {
+        "feature": "od280/od315_of_diluted_wines",
+        "ks": 0.09958228905597327,
+        "p_raw": 0.8529651851245258
+      },
+      {
+        "feature": "ash",
+        "ks": 0.06766917293233082,
+        "p_raw": 0.994127885377038
+      },
+      {
+        "feature": "proanthocyanins",
+        "ks": 0.06549707602339182,
+        "p_raw": 0.9958362163367279
+      }
+    ]
+  },
+  {
+    "dataset": "load_wine",
+    "seed": 43,
+    "injected_train_label_noise": 0.1,
+    "baseline_f1": 0.9077086656034025,
+    "balanced_accuracy": 0.9077086656034025,
+    "dummy_f1": 0.16666666666666666,
+    "train_rows": 133,
+    "validation_rows": 45,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 56,
+      "0": 40,
+      "2": 37
+    },
+    "suspect_fraction": 0.10526315789473684,
+    "anomaly_fraction": 0.05263157894736842,
+    "impacts": [
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9077086656034025,
+        "variant_f1": 0.9266672025292716,
+        "delta_f1": 0.01895853692586913,
+        "training_rows": 119
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9077086656034025,
+        "variant_f1": 0.9077086656034025,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9077086656034025,
+        "variant_f1": 0.9077086656034025,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9077086656034025,
+        "variant_f1": 0.9070593149540517,
+        "delta_f1": -0.0006493506493507883,
+        "training_rows": 133
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9077086656034025,
+        "variant_f1": 0.8807017543859649,
+        "delta_f1": -0.02700691121743759,
+        "training_rows": 126
+      }
+    ],
+    "drift": [
+      {
+        "feature": "alcalinity_of_ash",
+        "ks": 0.2504594820384294,
+        "p_raw": 0.02367785338738402
+      },
+      {
+        "feature": "nonflavanoid_phenols",
+        "ks": 0.19431913116123642,
+        "p_raw": 0.1349818126798875
+      },
+      {
+        "feature": "hue",
+        "ks": 0.19264828738512949,
+        "p_raw": 0.14074020147076993
+      },
+      {
+        "feature": "proline",
+        "ks": 0.1898078529657477,
+        "p_raw": 0.15234742057831102
+      },
+      {
+        "feature": "alcohol",
+        "ks": 0.18546365914786966,
+        "p_raw": 0.17005102733490898
+      },
+      {
+        "feature": "color_intensity",
+        "ks": 0.1622389306599833,
+        "p_raw": 0.2966813122056042
+      },
+      {
+        "feature": "magnesium",
+        "ks": 0.16157059314954053,
+        "p_raw": 0.3013631325943046
+      },
+      {
+        "feature": "flavanoids",
+        "ks": 0.1567251461988304,
+        "p_raw": 0.33772104013333254
+      },
+      {
+        "feature": "malic_acid",
+        "ks": 0.15254803675856307,
+        "p_raw": 0.36941672698536454
+      },
+      {
+        "feature": "total_phenols",
+        "ks": 0.14285714285714285,
+        "p_raw": 0.45050762607513245
+      },
+      {
+        "feature": "od280/od315_of_diluted_wines",
+        "ks": 0.09958228905597327,
+        "p_raw": 0.8529651851245258
+      },
+      {
+        "feature": "ash",
+        "ks": 0.06766917293233082,
+        "p_raw": 0.994127885377038
+      },
+      {
+        "feature": "proanthocyanins",
+        "ks": 0.06549707602339182,
+        "p_raw": 0.9958362163367279
+      }
+    ]
+  },
+  {
+    "dataset": "load_wine",
+    "seed": 43,
+    "injected_train_label_noise": 0.2,
+    "baseline_f1": 0.9329775588396277,
+    "balanced_accuracy": 0.9252525252525253,
+    "dummy_f1": 0.16666666666666666,
+    "train_rows": 133,
+    "validation_rows": 45,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 50,
+      "2": 42,
+      "0": 41
+    },
+    "suspect_fraction": 0.09022556390977443,
+    "anomaly_fraction": 0.05263157894736842,
+    "impacts": [
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9329775588396277,
+        "variant_f1": 0.9595238095238096,
+        "delta_f1": 0.026546250684181816,
+        "training_rows": 133
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9329775588396277,
+        "variant_f1": 0.9329775588396277,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9329775588396277,
+        "variant_f1": 0.9329775588396277,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9329775588396277,
+        "variant_f1": 0.9121176926054974,
+        "delta_f1": -0.020859866234130386,
+        "training_rows": 121
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9329775588396277,
+        "variant_f1": 0.8451548451548452,
+        "delta_f1": -0.08782271368478256,
+        "training_rows": 126
+      }
+    ],
+    "drift": [
+      {
+        "feature": "alcalinity_of_ash",
+        "ks": 0.2504594820384294,
+        "p_raw": 0.02367785338738402
+      },
+      {
+        "feature": "nonflavanoid_phenols",
+        "ks": 0.19431913116123642,
+        "p_raw": 0.1349818126798875
+      },
+      {
+        "feature": "hue",
+        "ks": 0.19264828738512949,
+        "p_raw": 0.14074020147076993
+      },
+      {
+        "feature": "proline",
+        "ks": 0.1898078529657477,
+        "p_raw": 0.15234742057831102
+      },
+      {
+        "feature": "alcohol",
+        "ks": 0.18546365914786966,
+        "p_raw": 0.17005102733490898
+      },
+      {
+        "feature": "color_intensity",
+        "ks": 0.1622389306599833,
+        "p_raw": 0.2966813122056042
+      },
+      {
+        "feature": "magnesium",
+        "ks": 0.16157059314954053,
+        "p_raw": 0.3013631325943046
+      },
+      {
+        "feature": "flavanoids",
+        "ks": 0.1567251461988304,
+        "p_raw": 0.33772104013333254
+      },
+      {
+        "feature": "malic_acid",
+        "ks": 0.15254803675856307,
+        "p_raw": 0.36941672698536454
+      },
+      {
+        "feature": "total_phenols",
+        "ks": 0.14285714285714285,
+        "p_raw": 0.45050762607513245
+      },
+      {
+        "feature": "od280/od315_of_diluted_wines",
+        "ks": 0.09958228905597327,
+        "p_raw": 0.8529651851245258
+      },
+      {
+        "feature": "ash",
+        "ks": 0.06766917293233082,
+        "p_raw": 0.994127885377038
+      },
+      {
+        "feature": "proanthocyanins",
+        "ks": 0.06549707602339182,
+        "p_raw": 0.9958362163367279
+      }
+    ]
+  },
+  {
+    "dataset": "load_wine",
+    "seed": 44,
+    "injected_train_label_noise": 0,
+    "baseline_f1": 0.934609250398724,
+    "balanced_accuracy": 0.9444444444444445,
+    "dummy_f1": 0.19047619047619047,
+    "train_rows": 133,
+    "validation_rows": 45,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 53,
+      "0": 41,
+      "2": 39
+    },
+    "suspect_fraction": 0.0,
+    "anomaly_fraction": 0.05263157894736842,
+    "impacts": [
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.934609250398724,
+        "variant_f1": 0.934609250398724,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.934609250398724,
+        "variant_f1": 0.934609250398724,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.934609250398724,
+        "variant_f1": 0.934609250398724,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.934609250398724,
+        "variant_f1": 0.934609250398724,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.934609250398724,
+        "variant_f1": 0.934609250398724,
+        "delta_f1": 0.0,
+        "training_rows": 126
+      }
+    ],
+    "drift": [
+      {
+        "feature": "total_phenols",
+        "ks": 0.235421888053467,
+        "p_raw": 0.039349955315859934
+      },
+      {
+        "feature": "proline",
+        "ks": 0.21102756892230576,
+        "p_raw": 0.08423214610147356
+      },
+      {
+        "feature": "ash",
+        "ks": 0.20050125313283207,
+        "p_raw": 0.11367525035765566
+      },
+      {
+        "feature": "malic_acid",
+        "ks": 0.18061821219715957,
+        "p_raw": 0.19403258717610097
+      },
+      {
+        "feature": "flavanoids",
+        "ks": 0.1720969089390142,
+        "p_raw": 0.23835516081273264
+      },
+      {
+        "feature": "proanthocyanins",
+        "ks": 0.16808688387635756,
+        "p_raw": 0.26080939708488027
+      },
+      {
+        "feature": "alcohol",
+        "ks": 0.13784461152882205,
+        "p_raw": 0.4930613714871106
+      },
+      {
+        "feature": "hue",
+        "ks": 0.13784461152882205,
+        "p_raw": 0.4930613714871106
+      },
+      {
+        "feature": "alcalinity_of_ash",
+        "ks": 0.12781954887218044,
+        "p_raw": 0.590005246417778
+      },
+      {
+        "feature": "od280/od315_of_diluted_wines",
+        "ks": 0.12464494569757728,
+        "p_raw": 0.614751702648213
+      },
+      {
+        "feature": "magnesium",
+        "ks": 0.1086048454469507,
+        "p_raw": 0.7722380677636078
+      },
+      {
+        "feature": "nonflavanoid_phenols",
+        "ks": 0.09724310776942356,
+        "p_raw": 0.8709438748138816
+      },
+      {
+        "feature": "color_intensity",
+        "ks": 0.0761904761904762,
+        "p_raw": 0.9791731031192451
+      }
+    ]
+  },
+  {
+    "dataset": "load_wine",
+    "seed": 44,
+    "injected_train_label_noise": 0.1,
+    "baseline_f1": 0.9162134270493403,
+    "balanced_accuracy": 0.9259259259259259,
+    "dummy_f1": 0.19047619047619047,
+    "train_rows": 133,
+    "validation_rows": 45,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 55,
+      "2": 41,
+      "0": 37
+    },
+    "suspect_fraction": 0.08270676691729323,
+    "anomaly_fraction": 0.05263157894736842,
+    "impacts": [
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.9162134270493403,
+        "variant_f1": 0.9814671814671815,
+        "delta_f1": 0.0652537544178412,
+        "training_rows": 122
+      },
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.9162134270493403,
+        "variant_f1": 0.9162134270493403,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.9162134270493403,
+        "variant_f1": 0.9162134270493403,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.9162134270493403,
+        "variant_f1": 0.9162134270493403,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.9162134270493403,
+        "variant_f1": 0.9162134270493403,
+        "delta_f1": 0.0,
+        "training_rows": 126
+      }
+    ],
+    "drift": [
+      {
+        "feature": "total_phenols",
+        "ks": 0.235421888053467,
+        "p_raw": 0.039349955315859934
+      },
+      {
+        "feature": "proline",
+        "ks": 0.21102756892230576,
+        "p_raw": 0.08423214610147356
+      },
+      {
+        "feature": "ash",
+        "ks": 0.20050125313283207,
+        "p_raw": 0.11367525035765566
+      },
+      {
+        "feature": "malic_acid",
+        "ks": 0.18061821219715957,
+        "p_raw": 0.19403258717610097
+      },
+      {
+        "feature": "flavanoids",
+        "ks": 0.1720969089390142,
+        "p_raw": 0.23835516081273264
+      },
+      {
+        "feature": "proanthocyanins",
+        "ks": 0.16808688387635756,
+        "p_raw": 0.26080939708488027
+      },
+      {
+        "feature": "alcohol",
+        "ks": 0.13784461152882205,
+        "p_raw": 0.4930613714871106
+      },
+      {
+        "feature": "hue",
+        "ks": 0.13784461152882205,
+        "p_raw": 0.4930613714871106
+      },
+      {
+        "feature": "alcalinity_of_ash",
+        "ks": 0.12781954887218044,
+        "p_raw": 0.590005246417778
+      },
+      {
+        "feature": "od280/od315_of_diluted_wines",
+        "ks": 0.12464494569757728,
+        "p_raw": 0.614751702648213
+      },
+      {
+        "feature": "magnesium",
+        "ks": 0.1086048454469507,
+        "p_raw": 0.7722380677636078
+      },
+      {
+        "feature": "nonflavanoid_phenols",
+        "ks": 0.09724310776942356,
+        "p_raw": 0.8709438748138816
+      },
+      {
+        "feature": "color_intensity",
+        "ks": 0.0761904761904762,
+        "p_raw": 0.9791731031192451
+      }
+    ]
+  },
+  {
+    "dataset": "load_wine",
+    "seed": 44,
+    "injected_train_label_noise": 0.2,
+    "baseline_f1": 0.8995670995670996,
+    "balanced_accuracy": 0.9259259259259259,
+    "dummy_f1": 0.19047619047619047,
+    "train_rows": 133,
+    "validation_rows": 45,
+    "missing_fraction": 0.0,
+    "duplicate_fraction": 0.0,
+    "class_counts": {
+      "1": 45,
+      "2": 45,
+      "0": 43
+    },
+    "suspect_fraction": 0.20300751879699247,
+    "anomaly_fraction": 0.05263157894736842,
+    "impacts": [
+      {
+        "issue": "Class imbalance",
+        "control_f1": 0.8995670995670996,
+        "variant_f1": 0.9220779220779222,
+        "delta_f1": 0.022510822510822592,
+        "training_rows": 133
+      },
+      {
+        "issue": "Anomaly candidates",
+        "control_f1": 0.8995670995670996,
+        "variant_f1": 0.9220779220779222,
+        "delta_f1": 0.022510822510822592,
+        "training_rows": 126
+      },
+      {
+        "issue": "Suspected label errors",
+        "control_f1": 0.8995670995670996,
+        "variant_f1": 0.9074561403508771,
+        "delta_f1": 0.007889040783777501,
+        "training_rows": 106
+      },
+      {
+        "issue": "Missing values",
+        "control_f1": 0.8995670995670996,
+        "variant_f1": 0.8995670995670996,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      },
+      {
+        "issue": "Exact duplicates",
+        "control_f1": 0.8995670995670996,
+        "variant_f1": 0.8995670995670996,
+        "delta_f1": 0.0,
+        "training_rows": 133
+      }
+    ],
+    "drift": [
+      {
+        "feature": "total_phenols",
+        "ks": 0.235421888053467,
+        "p_raw": 0.039349955315859934
+      },
+      {
+        "feature": "proline",
+        "ks": 0.21102756892230576,
+        "p_raw": 0.08423214610147356
+      },
+      {
+        "feature": "ash",
+        "ks": 0.20050125313283207,
+        "p_raw": 0.11367525035765566
+      },
+      {
+        "feature": "malic_acid",
+        "ks": 0.18061821219715957,
+        "p_raw": 0.19403258717610097
+      },
+      {
+        "feature": "flavanoids",
+        "ks": 0.1720969089390142,
+        "p_raw": 0.23835516081273264
+      },
+      {
+        "feature": "proanthocyanins",
+        "ks": 0.16808688387635756,
+        "p_raw": 0.26080939708488027
+      },
+      {
+        "feature": "alcohol",
+        "ks": 0.13784461152882205,
+        "p_raw": 0.4930613714871106
+      },
+      {
+        "feature": "hue",
+        "ks": 0.13784461152882205,
+        "p_raw": 0.4930613714871106
+      },
+      {
+        "feature": "alcalinity_of_ash",
+        "ks": 0.12781954887218044,
+        "p_raw": 0.590005246417778
+      },
+      {
+        "feature": "od280/od315_of_diluted_wines",
+        "ks": 0.12464494569757728,
+        "p_raw": 0.614751702648213
+      },
+      {
+        "feature": "magnesium",
+        "ks": 0.1086048454469507,
+        "p_raw": 0.7722380677636078
+      },
+      {
+        "feature": "nonflavanoid_phenols",
+        "ks": 0.09724310776942356,
+        "p_raw": 0.8709438748138816
+      },
+      {
+        "feature": "color_intensity",
+        "ks": 0.0761904761904762,
+        "p_raw": 0.9791731031192451
+      }
+    ]
+  }
+]
